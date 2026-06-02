@@ -1,0 +1,247 @@
+<!-- 쏭킴 백엔드 개발자 개인 프로필 페이지 -->
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>쏭킴 — Backend Developer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+  <!-- ======== Navigation ======== -->
+  <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- 로고 -->
+      <a href="#hero" class="text-xl font-black text-violet-400 tracking-tight">쏭킴</a>
+
+      <!-- 데스크탑 메뉴 -->
+      <ul class="hidden md:flex gap-8 text-sm font-medium text-slate-600">
+        <li><a href="#about"    class="hover:text-violet-400 transition-colors duration-200">About</a></li>
+        <li><a href="#skills"   class="hover:text-blue-400   transition-colors duration-200">Skills</a></li>
+        <li><a href="#projects" class="hover:text-emerald-400 transition-colors duration-200">Projects</a></li>
+        <li><a href="#contact"  class="hover:text-violet-400 transition-colors duration-200">Contact</a></li>
+      </ul>
+
+      <!-- 모바일 햄버거 버튼 -->
+      <button id="menuBtn" class="md:hidden p-2 text-slate-600 hover:text-violet-500 transition-colors">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- 모바일 드롭다운 메뉴 -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white/95 backdrop-blur-md">
+      <ul class="flex flex-col px-6 py-4 gap-4 text-sm font-medium text-slate-600">
+        <li><a href="#about"    class="mobile-link block py-1 hover:text-violet-400  transition-colors">About</a></li>
+        <li><a href="#skills"   class="mobile-link block py-1 hover:text-blue-400    transition-colors">Skills</a></li>
+        <li><a href="#projects" class="mobile-link block py-1 hover:text-emerald-400 transition-colors">Projects</a></li>
+        <li><a href="#contact"  class="mobile-link block py-1 hover:text-violet-400  transition-colors">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ======== Hero ======== -->
+  <section id="hero" class="py-32 flex items-center justify-center relative overflow-hidden">
+    <div class="hero-bg absolute inset-0"></div>
+
+    <div class="relative z-10 text-center px-6 max-w-3xl mx-auto">
+      <p class="text-blue-600 text-xs font-bold tracking-widest uppercase mb-6 fade-in">
+        Backend Developer · 20+ Years
+      </p>
+
+      <h1 class="text-7xl md:text-9xl font-black mb-6 fade-in leading-none" style="animation-delay:.1s">
+        쏭킴
+      </h1>
+
+      <p class="text-2xl md:text-3xl text-slate-600 mb-10 h-10 fade-in" style="animation-delay:.2s">
+        <span id="typed" class="text-violet-600 font-bold"></span><span class="typing-cursor">|</span>
+        <span class="text-slate-500"> 개발자</span>
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center fade-in" style="animation-delay:.3s">
+        <a href="#projects"
+           class="px-8 py-3.5 bg-blue-600 hover:bg-blue-500 text-white font-bold rounded-full transition-all duration-200 hover:shadow-lg hover:shadow-blue-500/30 hover:-translate-y-0.5">
+          포트폴리오 보기
+        </a>
+        <a href="#contact"
+           class="px-8 py-3.5 border border-slate-400 hover:border-violet-500 hover:text-violet-600 font-bold rounded-full transition-all duration-200 hover:-translate-y-0.5">
+          연락하기
+        </a>
+      </div>
+    </div>
+
+    <!-- 스크롤 인디케이터 -->
+    <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce text-slate-400">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ======== About ======== -->
+  <section id="about" class="py-28 px-6">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="section-title reveal">About</h2>
+
+      <p class="text-slate-600 text-lg leading-relaxed mb-14 reveal">
+        결제·회원·콘텐츠를 개발·운영해온
+        <span class="text-emerald-400 font-semibold">20여 년 경력</span>의 백엔드 개발자입니다.<br/>
+        PHP 언어부터 시작해 Ruby, Java, 최근에는 Kotlin까지 다양한 언어로 프로젝트를 운영해 왔습니다.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="card reveal">
+          <div class="text-4xl mb-4">💳</div>
+          <h3 class="font-bold text-lg mb-2 text-blue-600">결제 시스템</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">PG 연동부터 정산 자동화까지 안정적인 결제 플로우를 설계·운영</p>
+        </div>
+        <div class="card reveal" style="transition-delay:.1s">
+          <div class="text-4xl mb-4">👤</div>
+          <h3 class="font-bold text-lg mb-2 text-violet-600">회원 플랫폼</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">인증·권한·세션 관리 및 대규모 회원 데이터 설계·운영 경험</p>
+        </div>
+        <div class="card reveal" style="transition-delay:.2s">
+          <div class="text-4xl mb-4">📦</div>
+          <h3 class="font-bold text-lg mb-2 text-emerald-600">콘텐츠 서비스</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">콘텐츠 유통·DRM·스트리밍 시스템 백엔드 구축 및 운영</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== Skills ======== -->
+  <section id="skills" class="py-28 px-6 bg-slate-100">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="section-title reveal">Skills</h2>
+
+      <div class="grid grid-cols-3 sm:grid-cols-6 gap-4">
+        <div class="skill-card reveal">
+          <span class="text-4xl">🐘</span>
+          <span class="mt-3 font-bold text-sm text-blue-600">PHP</span>
+          <span class="mt-1 text-xs text-slate-500">20+ yrs</span>
+        </div>
+        <div class="skill-card reveal" style="transition-delay:.05s">
+          <span class="text-4xl">☕</span>
+          <span class="mt-3 font-bold text-sm text-violet-600">Java</span>
+          <span class="mt-1 text-xs text-slate-500">15+ yrs</span>
+        </div>
+        <div class="skill-card reveal" style="transition-delay:.10s">
+          <span class="text-4xl">🎯</span>
+          <span class="mt-3 font-bold text-sm text-purple-600">Kotlin</span>
+          <span class="mt-1 text-xs text-slate-500">5+ yrs</span>
+        </div>
+        <div class="skill-card reveal" style="transition-delay:.15s">
+          <span class="text-4xl">🟨</span>
+          <span class="mt-3 font-bold text-sm text-emerald-600">JavaScript</span>
+          <span class="mt-1 text-xs text-slate-500">15+ yrs</span>
+        </div>
+        <div class="skill-card reveal" style="transition-delay:.20s">
+          <span class="text-4xl">🌐</span>
+          <span class="mt-3 font-bold text-sm text-blue-300">HTML</span>
+          <span class="mt-1 text-xs text-slate-500">20+ yrs</span>
+        </div>
+        <div class="skill-card reveal" style="transition-delay:.25s">
+          <span class="text-4xl">🎨</span>
+          <span class="mt-3 font-bold text-sm text-violet-600">CSS</span>
+          <span class="mt-1 text-xs text-slate-500">20+ yrs</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== Projects ======== -->
+  <section id="projects" class="py-28 px-6">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="section-title reveal">Projects</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- 카드 1 : 결제 -->
+        <div class="project-card reveal">
+          <div class="flex items-center gap-2 mb-4">
+            <span class="dot bg-blue-400"></span>
+            <span class="badge text-blue-400 border-blue-400/30 bg-blue-400/10">Payment</span>
+          </div>
+          <h3 class="font-bold text-lg mb-2 text-blue-700">결제 통합 플랫폼</h3>
+          <p class="text-slate-500 text-sm mb-5 leading-relaxed flex-1">
+            다수의 PG사를 단일 API로 추상화한 결제 게이트웨이. 월 거래 수백만 건 처리.
+          </p>
+          <div class="flex flex-wrap gap-2 mb-5">
+            <span class="tag">Kotlin</span>
+            <span class="tag">Spring Boot</span>
+            <span class="tag">MySQL</span>
+          </div>
+          <a href="#" class="text-sm text-blue-400 hover:text-blue-300 transition-colors font-medium">
+            View Details →
+          </a>
+        </div>
+
+        <!-- 카드 2 : 회원 -->
+        <div class="project-card reveal" style="transition-delay:.1s">
+          <div class="flex items-center gap-2 mb-4">
+            <span class="dot bg-violet-400"></span>
+            <span class="badge text-violet-400 border-violet-400/30 bg-violet-400/10">Member</span>
+          </div>
+          <h3 class="font-bold text-lg mb-2 text-violet-700">통합 회원 시스템</h3>
+          <p class="text-slate-500 text-sm mb-5 leading-relaxed flex-1">
+            소셜 로그인·SSO·권한 관리를 포함한 수십만 규모 회원 플랫폼 구축.
+          </p>
+          <div class="flex flex-wrap gap-2 mb-5">
+            <span class="tag">Java</span>
+            <span class="tag">Spring Security</span>
+            <span class="tag">Redis</span>
+          </div>
+          <a href="#" class="text-sm text-violet-400 hover:text-violet-600 transition-colors font-medium">
+            View Details →
+          </a>
+        </div>
+
+        <!-- 카드 3 : 콘텐츠 -->
+        <div class="project-card reveal" style="transition-delay:.2s">
+          <div class="flex items-center gap-2 mb-4">
+            <span class="dot bg-emerald-400"></span>
+            <span class="badge text-emerald-400 border-emerald-400/30 bg-emerald-400/10">Content</span>
+          </div>
+          <h3 class="font-bold text-lg mb-2 text-emerald-700">콘텐츠 유통 시스템</h3>
+          <p class="text-slate-500 text-sm mb-5 leading-relaxed flex-1">
+            DRM·스트리밍·다운로드를 지원하는 디지털 콘텐츠 배급 백엔드.
+          </p>
+          <div class="flex flex-wrap gap-2 mb-5">
+            <span class="tag">PHP</span>
+            <span class="tag">Ruby</span>
+            <span class="tag">PostgreSQL</span>
+          </div>
+          <a href="#" class="text-sm text-emerald-400 hover:text-emerald-600 transition-colors font-medium">
+            View Details →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== Contact ======== -->
+  <section id="contact" class="py-28 px-6 bg-slate-100">
+    <div class="max-w-2xl mx-auto text-center">
+      <h2 class="section-title reveal" style="display:inline-block">Contact</h2>
+      <p class="text-slate-600 mt-4 mb-10 reveal">새로운 프로젝트나 협업 문의를 환영합니다.</p>
+      <a href="mailto:imationzero@gmail.com"
+         class="inline-flex items-center gap-3 px-10 py-4 bg-gradient-to-r from-blue-600 via-violet-600 to-purple-600 hover:from-blue-500 hover:via-violet-500 hover:to-purple-500 text-white font-bold rounded-full transition-all duration-300 hover:shadow-xl hover:shadow-violet-500/25 hover:-translate-y-1 reveal">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+        </svg>
+        imationzero@gmail.com
+      </a>
+    </div>
+  </section>
+
+  <!-- ======== Footer ======== -->
+  <footer class="py-8 px-6 border-t border-slate-200 text-center text-slate-400 text-sm">
+    <p>© 2026 쏭킴. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
